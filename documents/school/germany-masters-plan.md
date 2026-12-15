@@ -65,6 +65,31 @@ slot is multidimensional analysis (no multivariable calculus in the
 attested MATH 161/162 content) - to be raised with Augsburg
 admissions by email before applying.
 
+## Full-ride parallel lane: Erasmus Mundus (added 2026-12-15)
+
+Not Germany-based (multi-country study) but 100 percent funded
+(~EUR 1,400/month plus tuition waiver) with free applications. Runs in
+parallel to the Germany lane, not instead of it.
+
+| Program | Consortium | Scholarship deadline | Status |
+|---|---|---|---|
+| BDMA Big Data Management and Analytics | ULB Brussels, UPC Barcelona, TU Eindhoven | 11 Jan 2027 (refs due 18 Jan) | secondary source, verify portal |
+| EMAI Joint Master in AI | UPF Barcelona and partners | 2 Feb 2027 | VERIFIED official upf.edu |
+| EDISS Data-intensive Intelligent Software Systems | Abo Akademi, L'Aquila, Coimbra | ~mid Jan 2027, exact date TBD | EDISS requires paper TOEFL or IELTS, MOI rejected |
+
+Key gate: IELTS Academic. EDISS rejects medium-of-instruction letters
+outright; BDMA and EMAI English rules unverified. Decision needed on
+booking IELTS in Accra this week.
+
+Documents needed for all three: transcript, degree certificate, two
+reference letters (one academic, one professional), English proof.
+Academic referee: Prof. M. Asante (KNUST CS). Professional referee:
+Amazethu lead. Request both immediately.
+
+EPOS verdict (2026-12-14): eligible on paper (Ghana, BSc 2023, 3+ years
+work) but no pure data science courses in the scheme and most 2027
+deadlines closed. Not pursued; DAAD lines reopen mid-2027 for 2028.
+
 ## Unchecked — no silent drops, each gets a status before shortlisting
 
 From the owner's DAAD paste, still not verified: Regensburg
