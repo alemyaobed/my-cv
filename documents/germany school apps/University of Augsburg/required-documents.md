@@ -11,7 +11,7 @@ From the official program page, verified 2026-11-19.
 | APS certificate | exempt | China, India, Vietnam only |
 | CV | have | polished versions in cv/ |
 | English B2 | have | degree from English-speaking institution is an accepted route; EF SET C1 and KNUST letter as backup |
-| Module descriptions or similar | to assemble | learning objectives and content for the seven aptitude areas |
+| Module descriptions or similar | have | KNUST Academic Course Description.pdf in SCHOOL DOCS; full curriculum tables plus per-course content descriptions |
 | GRE | not required | not mentioned anywhere |
 | Motivation letter | not required | not on the checklist |
 
@@ -35,9 +35,38 @@ courses covering the seven areas:
 Already in hand: the departmental course-content attestation from
 Prof. M. Asante covers MATH 161, MATH 162, CSM 273 and CSM 258.
 
-To collect: KNUST course outlines for the remaining courses. The
-program accepts module descriptions "or similar", so course outlines
-with objectives and content qualify.
+The KNUST Academic Course Description (issued 2026-12-22, 16 pages)
+now covers all seven areas with per-course content descriptions,
+verified against the list above:
+
+1. Multidimensional analysis: MATH 161 (differentiation, integration,
+   maxima and minima) + MATH 162 Pure Math II (coordinate geometry,
+   conics, parametric curves, definite integrals, areas and volumes).
+   Caveat: nothing explicitly multivariable, no partial derivatives or
+   multiple integrals named. Still the soft slot; the admissions email
+   question decides it.
+2. Abstract linear algebra: CSM 273 full description, matrix algebra
+   through eigenvalues, similarity transformations, quadratic forms.
+3. High-level programming: CSM 158 C++ (OOP, inheritance,
+   polymorphism, templates, exceptions), CSM 281 Java.
+4. Practical programming: CSM 158, CSM 281, CSM 264 Visual Basic,
+   all with practical hours in the credit structure.
+5. Algorithms or numerical methods: CSM 258 (errors, interpolation,
+   numerical differentiation and integration, ODEs) plus CSM 387/388
+   Data Structures I and II.
+6. Discrete structures, databases: MATH 163 Discrete I (sets,
+   relations, logic, induction), Discrete II content (Boolean algebra,
+   difference equations), CSM 297/260 Databases I and II.
+7. DS or ML: CSM 395 Introduction to AI (knowledge representation,
+   production rules, semantic networks, frames), plus CSM 498 Expert
+   Systems as reinforcement.
+
+Known defect in the document: the description block for Discrete
+Mathematics II is mislabeled "MATH 162 Introduction to Discrete
+Mathematics II" (line-level typo; the real MATH 162 Pure Mathematics II
+has its own correct block). The correct code is MATH 170. Ask the
+department to fix the heading, or pair the document with the Asante
+attestation and curriculum table, which disambiguate.
 
 Deadlines: official March 1 (summer) and September 1 (winter);
 visa-track recommendation May 1 for winter.
